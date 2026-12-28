@@ -1,5 +1,7 @@
 # Minecraft com os amigos
 
+## ⬇️ [BAIXAR OS MODS (modsV1.zip)](https://github.com/nata0702/minecraft-amigos/releases/download/mods/modsV1.zip)
+
 Mods e mundo para qualquer um do grupo poder hospedar.
 
 ## Primeira vez
