@@ -5,8 +5,28 @@ Mods e mundo para qualquer um do grupo poder hospedar.
 ## Primeira vez
 1. Aceite o convite deste repositório.
 2. Tenha o jogo em **NeoForge 1.21.1** e abra uma vez.
-3. Em [Releases](../../releases/tag/mods), baixe o **modsV1.zip**. Guarde seus mods antigos em outra pasta e extraia os .jar dentro de `.minecraft\mods`.
+3. Em [Releases](../../releases/tag/mods), baixe o **modsV1.zip** (é a pasta de mods inteira). Guarde seus mods antigos em outra pasta e extraia os .jar dentro de `.minecraft\mods`.
 4. Nesta página, clique em **Code > Download ZIP** e extraia numa pasta.
+5. Feche o Minecraft e abra **AJUSTAR-TECLAS.bat**.
+
+## Teclas
+**AJUSTAR-TECLAS.bat** deixa as teclas dos mods iguais para todo mundo, sem conflito. Não mexe nas teclas do próprio Minecraft (andar, pular, inventário), só desliga a de Interações Sociais, que usava o P. As teclas antigas ficam guardadas em `.minecraft\backups`.
+
+Quando os mods mudarem, baixe esta página de novo e abra o botão outra vez.
+
+| Tecla | O que faz |
+|---|---|
+| P | Árvore de habilidades |
+| R | Rolar |
+| V | Usar magia do livro (Iron's Spells) |
+| Z | Roda de magias (Iron's Spells) |
+| X | Segurar para trocar de magia (Iron's Spells) |
+| B | Mochila |
+| ; | Mapa grande |
+| K | Aumentar o minimapa |
+| N | Marcar um ponto no mapa |
+| J | Comandar soldados (Recruits) |
+| F4 | Acessórios |
 
 ## Quem vai hospedar
 1. Combine no grupo: **só uma pessoa hospeda por vez**.

@@ -1,0 +1,189 @@
+# Teclas do grupo. Para usar: feche o Minecraft e abra AJUSTAR-TECLAS.bat
+# Linhas "normal" sao as teclas do proprio Minecraft: o ajuste NAO mexe nelas.
+key_key.socialInteractions:key.keyboard.unknown
+key_accessories.key.open_accessories_screen:key.keyboard.h
+key_artifacts.key.charm_of_shrinking.toggle:key.keyboard.unknown
+key_artifacts.key.charm_of_sinking.toggle:key.keyboard.unknown
+key_artifacts.key.helium_flamingo.activate:key.keyboard.unknown
+key_artifacts.key.night_vision_goggles.toggle:key.keyboard.unknown
+key_artifacts.key.scarf_of_invisibility.toggle:key.keyboard.unknown
+key_artifacts.key.universal_attractor.toggle:key.keyboard.unknown
+key_gui.xaero_alternative_list_players:key.keyboard.unknown
+key_gui.xaero_display_all_sets:key.keyboard.unknown
+key_gui.xaero_enlarge_map:key.keyboard.k
+key_gui.xaero_instant_waypoint:key.keyboard.keypad.add
+key_gui.xaero_map_zoom_in:key.keyboard.unknown
+key_gui.xaero_map_zoom_out:key.keyboard.unknown
+key_gui.xaero_minimap_server_profiles:key.keyboard.unknown
+key_gui.xaero_minimap_settings:key.keyboard.y
+key_gui.xaero_new_waypoint:key.keyboard.n
+key_gui.xaero_open_map:key.keyboard.semicolon
+key_gui.xaero_open_settings:key.keyboard.right.bracket
+key_gui.xaero_quick_confirm:key.keyboard.keypad.9
+key_gui.xaero_reverse_entity_radar:key.keyboard.unknown
+key_gui.xaero_switch_waypoint_set:key.keyboard.unknown
+key_gui.xaero_toggle_dimension:key.keyboard.unknown
+key_gui.xaero_toggle_entity_radar:key.keyboard.unknown
+key_gui.xaero_toggle_grid:key.keyboard.unknown
+key_gui.xaero_toggle_light_overlay:key.keyboard.unknown
+key_gui.xaero_toggle_manual_cave_mode:key.keyboard.unknown
+key_gui.xaero_toggle_map:key.keyboard.unknown
+key_gui.xaero_toggle_map_waypoints:key.keyboard.unknown
+key_gui.xaero_toggle_pac_chunk_claims:key.keyboard.unknown
+key_gui.xaero_toggle_slime:key.keyboard.unknown
+key_gui.xaero_toggle_tracked_players_in_world:key.keyboard.unknown
+key_gui.xaero_toggle_tracked_players_on_map:key.keyboard.unknown
+key_gui.xaero_toggle_waypoints:key.keyboard.unknown
+key_gui.xaero_waypoints_key:key.keyboard.f7
+key_gui.xaero_world_map_server_settings:key.keyboard.unknown
+key_gui.xaero_zoom_in:key.keyboard.unknown
+key_gui.xaero_zoom_out:key.keyboard.unknown
+key_key.aether.gravitite_jump_ability.desc:key.keyboard.space
+key_key.aether.invisibility_toggle.desc:key.keyboard.f8
+key_key.aether.open_accessories.desc:key.keyboard.i
+key_key.antarchy.brutalfly_flap:key.keyboard.left.shift
+key_key.antarchy.mount_flight_toggle:key.keyboard.comma
+key_key.antarchy.mount_special:key.keyboard.left.control
+key_key.antarchy.royal_boundary:key.keyboard.f12
+key_key.antarchy.royal_inversion_toggle:key.keyboard.f10
+key_key.antarchy.tigers_eye_camouflage:key.keyboard.unknown
+key_key.curios.open.desc:key.keyboard.f4
+key_key.deep_aether.slider_eye_ability:key.keyboard.keypad.8
+key_key.deep_aether.stratus_dash_ability.desc:key.keyboard.period
+key_key.deep_aether.toggle_skyjade_transparency:key.keyboard.equal
+key_key.entityculling.toggle:key.keyboard.unknown
+key_key.immersiveores.showoutline:key.keyboard.o
+key_key.irons_spellbooks.spell_bar_modifier:key.keyboard.x
+key_key.irons_spellbooks.spell_quick_cast_1:key.keyboard.unknown
+key_key.irons_spellbooks.spell_quick_cast_10:key.keyboard.unknown
+key_key.irons_spellbooks.spell_quick_cast_11:key.keyboard.unknown
+key_key.irons_spellbooks.spell_quick_cast_12:key.keyboard.unknown
+key_key.irons_spellbooks.spell_quick_cast_13:key.keyboard.unknown
+key_key.irons_spellbooks.spell_quick_cast_14:key.keyboard.unknown
+key_key.irons_spellbooks.spell_quick_cast_15:key.keyboard.unknown
+key_key.irons_spellbooks.spell_quick_cast_2:key.keyboard.unknown
+key_key.irons_spellbooks.spell_quick_cast_3:key.keyboard.unknown
+key_key.irons_spellbooks.spell_quick_cast_4:key.keyboard.unknown
+key_key.irons_spellbooks.spell_quick_cast_5:key.keyboard.unknown
+key_key.irons_spellbooks.spell_quick_cast_6:key.keyboard.unknown
+key_key.irons_spellbooks.spell_quick_cast_7:key.keyboard.unknown
+key_key.irons_spellbooks.spell_quick_cast_8:key.keyboard.unknown
+key_key.irons_spellbooks.spell_quick_cast_9:key.keyboard.unknown
+key_key.irons_spellbooks.spell_wheel:key.keyboard.z
+key_key.irons_spellbooks.spell_wheel_toggle:key.keyboard.unknown
+key_key.irons_spellbooks.spellbook_cast:key.keyboard.v
+key_key.jade.config:key.keyboard.keypad.0
+key_key.jade.narrate:key.keyboard.keypad.5
+key_key.jade.show_details:key.keyboard.left.shift
+key_key.jade.show_overlay:key.keyboard.keypad.1
+key_key.jade.show_recipes:key.keyboard.keypad.3
+key_key.jade.show_uses:key.keyboard.keypad.4
+key_key.jade.toggle_liquid:key.keyboard.keypad.2
+key_key.jei.bookmark:key.keyboard.a
+key_key.jei.cheatItemStack:key.mouse.left:SHIFT
+key_key.jei.cheatItemStack2:key.mouse.middle
+key_key.jei.cheatOneItem:key.mouse.left
+key_key.jei.cheatOneItem2:key.mouse.right
+key_key.jei.clearSearchBar:key.mouse.right
+key_key.jei.closeRecipeGui:key.keyboard.escape
+key_key.jei.copy.recipe.id:key.keyboard.unknown
+key_key.jei.focusSearch:key.keyboard.f:CONTROL
+key_key.jei.maxTransferRecipeBookmark:key.mouse.left:CONTROL
+key_key.jei.nextCategory:key.keyboard.page.down:SHIFT
+key_key.jei.nextPage:key.keyboard.unknown
+key_key.jei.nextRecipePage:key.keyboard.page.down
+key_key.jei.nextSearch:key.keyboard.down
+key_key.jei.pauseRecipeCycling:key.keyboard.left.shift
+key_key.jei.previousCategory:key.keyboard.page.up:SHIFT
+key_key.jei.previousPage:key.keyboard.unknown
+key_key.jei.previousRecipePage:key.keyboard.page.up
+key_key.jei.previousSearch:key.keyboard.up
+key_key.jei.quickMove:key.mouse.left:SHIFT
+key_key.jei.recipeBack:key.keyboard.backspace
+key_key.jei.recipeForward:key.keyboard.unknown
+key_key.jei.shareToChat:key.keyboard.unknown
+key_key.jei.showRecipe:key.keyboard.r
+key_key.jei.showRecipe2:key.mouse.left
+key_key.jei.showUses:key.keyboard.u
+key_key.jei.showUses2:key.mouse.right
+key_key.jei.toggleBookmarkOverlay:key.keyboard.unknown
+key_key.jei.toggleCheatMode:key.keyboard.unknown
+key_key.jei.toggleCheatModeConfigButton:key.mouse.left:CONTROL
+key_key.jei.toggleEditMode:key.keyboard.unknown
+key_key.jei.toggleHideIngredient:key.mouse.left:CONTROL
+key_key.jei.toggleOverlay:key.keyboard.o:CONTROL
+key_key.jei.toggleWildcardHideIngredient:key.mouse.right:CONTROL
+key_key.jei.transferRecipeBookmark:key.mouse.left:SHIFT
+key_key.modernfix.config:key.keyboard.unknown
+key_key.ponder.ponder:key.keyboard.w
+key_key.puffish_skills.open:key.keyboard.p
+key_key.recruits.command_screen_key:key.keyboard.j
+key_key.recruits.map_screen_key:key.keyboard.m
+key_key.recruits.team_screen_key:key.keyboard.f6
+key_key.simplyswords.mainhand_ability:key.keyboard.unknown
+key_key.simplyswords.offhand_ability:key.keyboard.unknown
+key_key.simplytooltips.capture_gif:key.keyboard.h
+key_key.simplytooltips.cycle_tab:key.keyboard.g
+key_key.sophisticatedbackpacks.inventory_interaction:key.keyboard.c
+key_key.sophisticatedbackpacks.open_backpack:key.keyboard.b
+key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.z:ALT
+key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.x:ALT
+key_key.sophisticatedbackpacks.toggle_upgrade_3:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_4:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_5:key.keyboard.unknown
+key_key.sophisticatedbackpacks.tool_swap:key.keyboard.unknown
+key_key.sophisticatedcore.sort:key.mouse.middle
+key_key.sophisticatedcore.transfer_to_inventory:key.keyboard.right.bracket
+key_key.sophisticatedcore.transfer_to_storage:key.keyboard.left.bracket
+key_key.twilightforest.item_display_map_cycle:key.keyboard.keypad.multiply
+key_key.twilightforest.red_thread_vision:key.keyboard.unknown
+key_key.twilightforest.swap_hotbar:key.keyboard.f9
+key_key.twilightforest.zoom:key.keyboard.keypad.6
+key_keybindings.spell_engine.bypass_spell_hotbar:key.keyboard.left.alt
+key_keybindings.spell_engine.spell_hotbar_1:key.keyboard.unknown
+key_keybindings.spell_engine.spell_hotbar_2:key.keyboard.unknown
+key_keybindings.spell_engine.spell_hotbar_3:key.keyboard.unknown
+key_keybindings.spell_engine.spell_hotbar_4:key.keyboard.unknown
+key_keybindings.spell_engine.spell_hotbar_5:key.keyboard.unknown
+key_keybindings.spell_engine.spell_hotbar_6:key.keyboard.unknown
+key_keybindings.spell_engine.spell_hotbar_7:key.keyboard.unknown
+key_keybindings.spell_engine.spell_hotbar_8:key.keyboard.unknown
+key_keybindings.spell_engine.spell_hotbar_9:key.keyboard.unknown
+key_keybindings.spell_engine.tooltip_details:key.keyboard.unknown
+key_keybinds.bettercombat.feint:key.keyboard.unknown
+key_keybinds.bettercombat.toggle_mine_with_weapons:key.keyboard.unknown
+key_keybinds.combat_roll.roll:key.keyboard.r
+key_lambdynlights.key.toggle_fps_dynamic_lighting:key.keyboard.unknown
+normal key_key.advancements:key.keyboard.l
+normal key_key.attack:key.mouse.left
+normal key_key.back:key.keyboard.s
+normal key_key.chat:key.keyboard.t
+normal key_key.command:key.keyboard.slash
+normal key_key.drop:key.keyboard.q
+normal key_key.forward:key.keyboard.w
+normal key_key.fullscreen:key.keyboard.f11
+normal key_key.hotbar.1:key.keyboard.1
+normal key_key.hotbar.2:key.keyboard.2
+normal key_key.hotbar.3:key.keyboard.3
+normal key_key.hotbar.4:key.keyboard.4
+normal key_key.hotbar.5:key.keyboard.5
+normal key_key.hotbar.6:key.keyboard.6
+normal key_key.hotbar.7:key.keyboard.7
+normal key_key.hotbar.8:key.keyboard.8
+normal key_key.hotbar.9:key.keyboard.9
+normal key_key.inventory:key.keyboard.e
+normal key_key.jump:key.keyboard.space
+normal key_key.left:key.keyboard.a
+normal key_key.loadToolbarActivator:key.keyboard.x
+normal key_key.pickItem:key.mouse.middle
+normal key_key.playerlist:key.keyboard.tab
+normal key_key.right:key.keyboard.d
+normal key_key.saveToolbarActivator:key.keyboard.c
+normal key_key.screenshot:key.keyboard.f2
+normal key_key.smoothCamera:key.keyboard.unknown
+normal key_key.sneak:key.keyboard.left.shift
+normal key_key.spectatorOutlines:key.keyboard.unknown
+normal key_key.sprint:key.keyboard.left.control
+normal key_key.swapOffhand:key.keyboard.f
+normal key_key.togglePerspective:key.keyboard.f5
+normal key_key.use:key.mouse.right
