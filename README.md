@@ -2,6 +2,14 @@
 
 ## ⬇️ [BAIXAR OS MODS (modsV1.zip)](https://github.com/nata0702/minecraft-amigos/releases/download/mods/modsV1.zip)
 
+## 🎮 Entrar no mundo (link da LAN)
+```
+COLE O LINK AQUI
+```
+No Minecraft: **Multijogador > Conexão Direta**, cole o link e entre.
+
+**Quem hospeda:** o link muda toda vez que o mundo é aberto para a LAN. [Clique aqui para trocar o link](https://github.com/nata0702/minecraft-amigos/edit/main/README.md), cole o novo no lugar do antigo e aperte **Commit changes**.
+
 Mods e mundo para qualquer um do grupo poder hospedar.
 
 ## Primeira vez
