@@ -13,7 +13,7 @@ No Minecraft: **Multijogador > Conexão Direta**, cole o link e entre.
 Mods e mundo para qualquer um do grupo poder hospedar.
 
 ## Primeira vez
-1. Aceite o convite deste repositório.
+1. Se você também for hospedar, aceite o convite desta página.
 2. Tenha o jogo em **NeoForge 1.21.1** e abra uma vez.
 3. Em [Releases](../../releases/tag/mods), baixe o **modsV1.zip** (é a pasta de mods inteira). Guarde seus mods antigos em outra pasta e extraia os .jar dentro de `.minecraft\mods`.
 4. Nesta página, clique em **Code > Download ZIP** e extraia numa pasta.
@@ -38,12 +38,39 @@ Quando os mods mudarem, baixe esta página de novo e abra o botão outra vez.
 | J | Comandar soldados (Recruits) |
 | F4 | Acessórios |
 
-## Quem vai hospedar
-1. Combine no grupo: **só uma pessoa hospeda por vez**.
-2. Abra **BAIXAR-MUNDO.bat** antes de jogar.
-3. Jogue. Ao terminar, saia do mundo e feche o Minecraft.
-4. Abra **ENVIAR-MUNDO.bat** e espere aparecer **PRONTO**.
+## 🌍 Passar o mundo para outra pessoa hospedar
+**Só uma pessoa hospeda por vez.** Se duas jogarem ao mesmo tempo, cada uma fica com um mundo diferente e não dá para juntar os dois.
 
-Quem só entra no mundo dos outros não precisa baixar nem enviar o mundo.
+### Parte 1: quem jogou por último envia
+1. No jogo, aperte **Esc** e clique em **Salvar e sair**.
+2. Feche o Minecraft.
+3. Abra a pasta que você extraiu desta página.
+4. Dê dois cliques em **ENVIAR-MUNDO.bat**.
+5. Espere aparecer **PRONTO! Mundo enviado**. Não feche a janela antes.
+6. Avise no grupo: "enviei, pode baixar".
+
+### Parte 2: quem vai hospedar baixa
+1. Feche o Minecraft.
+2. Dê dois cliques em **BAIXAR-MUNDO.bat**.
+3. Espere aparecer **PRONTO! Pode abrir o jogo e hospedar**.
+4. Abra o Minecraft, vá em **Um jogador** e entre em **Jogar com os amigos**.
+5. Abra para a LAN e mande o link no grupo.
+
+Ao terminar de jogar, quem hospedou faz a **Parte 1**.
+
+### Login e convite
+- Os dois botões pedem login no GitHub na primeira vez.
+- Para **enviar**, precisa de convite do dono da página. Para só baixar, não.
+- Quem só entra no mundo dos outros não precisa baixar nem enviar o mundo.
+
+### Se aparecer um aviso
+| Aviso | O que fazer |
+|---|---|
+| **O mundo está aberto** | Saia do mundo, feche o jogo e tente de novo |
+| **No GitHub há um mundo que você não baixou** | Alguém enviou depois de você. Feche a janela e fale com o grupo |
+| **Você já tem a versão mais nova** | Não precisa baixar, feche a janela |
+| **O envio falhou** | Seu mundo está intacto, é só tentar de novo |
+
+O **BAIXAR-MUNDO** guarda o mundo antigo do PC em `.minecraft\backups` antes de trocar.
 
 As versões antigas do mundo ficam em [Releases](../../releases), com data e hora no nome.
