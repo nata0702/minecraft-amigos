@@ -18,6 +18,15 @@ Mods e mundo para qualquer um do grupo poder hospedar.
 3. Em [Releases](../../releases/tag/mods), baixe o **modsV1.zip** (é a pasta de mods inteira). Guarde seus mods antigos em outra pasta e extraia os .jar dentro de `.minecraft\mods`.
 4. Nesta página, clique em **Code > Download ZIP** e extraia numa pasta.
 5. Feche o Minecraft e abra **AJUSTAR-TECLAS.bat**.
+6. Abra também **CONSERTAR-MAPA.bat**.
+
+## 📍 Os pontos do mapa sumiram?
+O link da LAN muda toda vez, e o mapa achava que cada link era um servidor novo. Para resolver, **cada pessoa faz uma vez no próprio PC**:
+1. Clique em **Code > Download ZIP** nesta página e extraia numa pasta.
+2. Feche o Minecraft.
+3. Dê dois cliques em **CONSERTAR-MAPA.bat** e espere aparecer **PRONTO!**
+
+Ele também recupera os pontos que você marcou com os links antigos.
 
 ## Teclas
 **AJUSTAR-TECLAS.bat** deixa as teclas dos mods iguais para todo mundo, sem conflito. Não mexe nas teclas do próprio Minecraft (andar, pular, inventário), só desliga a de Interações Sociais, que usava o P. As teclas antigas ficam guardadas em `.minecraft\backups`.
