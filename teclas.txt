@@ -52,7 +52,6 @@ key_key.deep_aether.slider_eye_ability:key.keyboard.keypad.8
 key_key.deep_aether.stratus_dash_ability.desc:key.keyboard.period
 key_key.deep_aether.toggle_skyjade_transparency:key.keyboard.equal
 key_key.entityculling.toggle:key.keyboard.unknown
-key_key.immersiveores.showoutline:key.keyboard.o
 key_key.irons_spellbooks.spell_bar_modifier:key.keyboard.x
 key_key.irons_spellbooks.spell_quick_cast_1:key.keyboard.unknown
 key_key.irons_spellbooks.spell_quick_cast_10:key.keyboard.unknown
