@@ -35,7 +35,10 @@ Quando os mods mudarem, baixe esta página de novo e abra o botão outra vez.
 
 | Tecla | O que faz |
 |---|---|
-| P | Árvore de habilidades |
+| P | Ficha do personagem: classe, nível e talentos |
+| O | Habilidade de evolução da classe |
+| Tecla à esquerda do 1 | Usar habilidade da classe (segure para abrir a roda) |
+| - | Chamar o cavalo (só a classe Rider) |
 | R | Rolar |
 | V | Usar magia do livro (Iron's Spells) |
 | Z | Roda de magias (Iron's Spells) |
@@ -46,6 +49,14 @@ Quando os mods mudarem, baixe esta página de novo e abra o botão outra vez.
 | N | Marcar um ponto no mapa |
 | J | Comandar soldados (Recruits) |
 | F4 | Acessórios |
+
+## ⚔️ Classes e monstros mais fortes
+Aperte **P** no jogo para escolher a classe. Os textos desse mod só existem em inglês e ucraniano.
+
+- Não existe stamina: correr, pular e bater não gastam nada.
+- Os chefes e os monstros fortes do Antarchy têm mais vida, batem mais forte e ganham vida extra para cada jogador a até 128 blocos.
+- Essa vida é decidida **quando o monstro aparece**. Fiquem juntos antes de chamar um chefe.
+- Escorpião Imperador e Basilisco matam num golpe quem está de diamante ou ferro.
 
 ## 🌍 Passar o mundo para outra pessoa hospedar
 **Só uma pessoa hospeda por vez.** Se duas jogarem ao mesmo tempo, cada uma fica com um mundo diferente e não dá para juntar os dois.

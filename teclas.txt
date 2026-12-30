@@ -114,8 +114,11 @@ key_key.jei.toggleOverlay:key.keyboard.o:CONTROL
 key_key.jei.toggleWildcardHideIngredient:key.mouse.right:CONTROL
 key_key.jei.transferRecipeBookmark:key.mouse.left:SHIFT
 key_key.modernfix.config:key.keyboard.unknown
+key_key.niccolorpg.character:key.keyboard.p
+key_key.niccolorpg.evolution:key.keyboard.o
+key_key.niccolorpg.horse:key.keyboard.minus
+key_key.niccolorpg.signs:key.keyboard.grave.accent
 key_key.ponder.ponder:key.keyboard.w
-key_key.puffish_skills.open:key.keyboard.p
 key_key.recruits.command_screen_key:key.keyboard.j
 key_key.recruits.map_screen_key:key.keyboard.m
 key_key.recruits.team_screen_key:key.keyboard.f6
