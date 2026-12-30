@@ -51,9 +51,14 @@ Quando os mods mudarem, baixe esta página de novo e abra o botão outra vez.
 | F4 | Acessórios |
 
 ## ⚔️ Classes e monstros mais fortes
-Aperte **P** no jogo para escolher a classe. Os textos desse mod só existem em inglês e ucraniano.
+**Baixou os mods antes de 30/12/2026? Baixe de novo no link do topo.** Com o zip antigo você entra, mas vê as barras e os textos errados.
+
+Aperte **P** no jogo para escolher a classe. Quase todos os textos desse mod só existem em inglês e ucraniano.
 
 - Não existe stamina: correr, pular e bater não gastam nada.
+- **Uma barra só, a azul (mana).** As habilidades da classe e as magias do Iron's Spells gastam dela. Tudo que dava stamina agora dá mana.
+- Cada golpe com a arma da sua classe devolve 1 de mana.
+- As magias batem mais forte em quem tem muita vida, então servem contra chefão. O dano soma com o dos amigos.
 - Os chefes e os monstros fortes do Antarchy têm mais vida, batem mais forte e ganham vida extra para cada jogador a até 128 blocos.
 - Essa vida é decidida **quando o monstro aparece**. Fiquem juntos antes de chamar um chefe.
 - Escorpião Imperador e Basilisco matam num golpe quem está de diamante ou ferro.
