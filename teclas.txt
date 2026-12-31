@@ -47,6 +47,10 @@ key_key.antarchy.mount_special:key.keyboard.left.control
 key_key.antarchy.royal_boundary:key.keyboard.f12
 key_key.antarchy.royal_inversion_toggle:key.keyboard.f10
 key_key.antarchy.tigers_eye_camouflage:key.keyboard.unknown
+key_key.cataclysm.ability:key.keyboard.g
+key_key.cataclysm.boots_ability:key.keyboard.down
+key_key.cataclysm.chestplate_ability:key.keyboard.right
+key_key.cataclysm.helmet_ability:key.keyboard.left
 key_key.curios.open.desc:key.keyboard.f4
 key_key.deep_aether.slider_eye_ability:key.keyboard.keypad.8
 key_key.deep_aether.stratus_dash_ability.desc:key.keyboard.period

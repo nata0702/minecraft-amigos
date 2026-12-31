@@ -49,9 +49,11 @@ Quando os mods mudarem, baixe esta página de novo e abra o botão outra vez.
 | N | Marcar um ponto no mapa |
 | J | Comandar soldados (Recruits) |
 | F4 | Acessórios |
+| G | Habilidade especial (Cataclysm) |
+| Seta esquerda / direita / baixo | Habilidade do capacete / peitoral / bota (Cataclysm) |
 
 ## ⚔️ Classes e monstros mais fortes
-**Sua pasta de mods não tem o arquivo `ajustes-niccolo-2.0.1.jar`? Baixe o zip de novo no link do topo.** Tire todos os mods antigos da pasta antes de extrair: não podem ficar o 2.0.0 e o 2.0.1 juntos.
+**Sua pasta de mods não tem o arquivo `ajustes-niccolo-2.0.2.jar`? Baixe o zip de novo no link do topo.** Tire todos os mods antigos da pasta antes de extrair: não podem ficar duas versões do ajustes-niccolo juntas.
 
 Aperte **P** no jogo para escolher a classe. Quase todos os textos desse mod só existem em inglês e ucraniano.
 
@@ -63,6 +65,21 @@ Aperte **P** no jogo para escolher a classe. Quase todos os textos desse mod só
 - Os chefes e os monstros fortes do Antarchy têm mais vida, batem mais forte e ganham vida extra para cada jogador a até 128 blocos.
 - Essa vida é decidida **quando o monstro aparece**. Fiquem juntos antes de chamar um chefe.
 - Escorpião Imperador, Basilisco e Ruler Of The Land (o chefe do fim do Twilight) matam num golpe quem está de diamante ou ferro.
+
+## 🗡️ Armas dos chefes
+As armas do Aether, do Cataclysm e as que os chefes derrubam batem no nível das armas do Antarchy. Vale também para as que já estavam no baú. A comparação é com a Ultimate Sword, que tem 31 de dano.
+
+| Arma | Dano |
+|---|---|
+| Espadas do Aether (Flaming, Lightning, Holy) | 26 |
+| Valkyrie Lance | 32 |
+| Espada do Ruler Of The Land | 36 |
+| Gauntlet of Guard (Cataclysm) | 33 |
+| The Incinerator (Cataclysm) | 40 |
+| Wrought Axe | 42 |
+| Ceraunus (Cataclysm) e Giant Sword, as duas lentas | 60 |
+
+**Cataclysm:** as masmorras só aparecem em lugar que ninguém visitou ainda. No mundo normal, fica a mais de 2.000 blocos da casa. Os chefes dele têm um limite de dano por golpe, então nenhuma arma mata rápido.
 
 ## 🌍 Passar o mundo para outra pessoa hospedar
 **Só uma pessoa hospeda por vez.** Se duas jogarem ao mesmo tempo, cada uma fica com um mundo diferente e não dá para juntar os dois.
