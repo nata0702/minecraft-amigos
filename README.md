@@ -51,7 +51,7 @@ Quando os mods mudarem, baixe esta página de novo e abra o botão outra vez.
 | F4 | Acessórios |
 
 ## ⚔️ Classes e monstros mais fortes
-**Baixou os mods antes de 30/12/2026? Baixe de novo no link do topo.** Com o zip antigo você entra, mas vê as barras e os textos errados.
+**Sua pasta de mods não tem o arquivo `ajustes-niccolo-2.0.0.jar`? Baixe o zip de novo no link do topo.** Com o antigo você entra, mas vê as barras e os textos errados.
 
 Aperte **P** no jogo para escolher a classe. Quase todos os textos desse mod só existem em inglês e ucraniano.
 
