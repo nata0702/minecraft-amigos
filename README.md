@@ -51,17 +51,18 @@ Quando os mods mudarem, baixe esta página de novo e abra o botão outra vez.
 | F4 | Acessórios |
 
 ## ⚔️ Classes e monstros mais fortes
-**Sua pasta de mods não tem o arquivo `ajustes-niccolo-2.0.0.jar`? Baixe o zip de novo no link do topo.** Com o antigo você entra, mas vê as barras e os textos errados.
+**Sua pasta de mods não tem o arquivo `ajustes-niccolo-2.0.1.jar`? Baixe o zip de novo no link do topo.** Tire todos os mods antigos da pasta antes de extrair: não podem ficar o 2.0.0 e o 2.0.1 juntos.
 
 Aperte **P** no jogo para escolher a classe. Quase todos os textos desse mod só existem em inglês e ucraniano.
 
 - Não existe stamina: correr, pular e bater não gastam nada.
 - **Uma barra só, a azul (mana).** As habilidades da classe e as magias do Iron's Spells gastam dela. Tudo que dava stamina agora dá mana.
+- Cada ponto de **Intelligence** dá 2 de mana e mais 1%. Cada ponto de **Endurance** dá 4 de mana. A barra fica maior, mas enche na mesma velocidade.
 - Cada golpe com a arma da sua classe devolve 1 de mana.
 - As magias batem mais forte em quem tem muita vida, então servem contra chefão. O dano soma com o dos amigos.
 - Os chefes e os monstros fortes do Antarchy têm mais vida, batem mais forte e ganham vida extra para cada jogador a até 128 blocos.
 - Essa vida é decidida **quando o monstro aparece**. Fiquem juntos antes de chamar um chefe.
-- Escorpião Imperador e Basilisco matam num golpe quem está de diamante ou ferro.
+- Escorpião Imperador, Basilisco e Ruler Of The Land (o chefe do fim do Twilight) matam num golpe quem está de diamante ou ferro.
 
 ## 🌍 Passar o mundo para outra pessoa hospedar
 **Só uma pessoa hospeda por vez.** Se duas jogarem ao mesmo tempo, cada uma fica com um mundo diferente e não dá para juntar os dois.
